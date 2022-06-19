@@ -1,6 +1,4 @@
-## Commands
-
-here are some available commands.
+### here are some available commands for bot.
 
 | Command | Function|
 |--|--|
