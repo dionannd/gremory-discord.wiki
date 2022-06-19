@@ -1,0 +1,1 @@
+©️ Gremory Discord Bot.
