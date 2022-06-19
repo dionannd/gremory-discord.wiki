@@ -1,3 +1,4 @@
+## `/` list
 here are some available commands for bot. start with prefix `/`:
 
 | command       | roles                    | description    |
@@ -7,9 +8,9 @@ here are some available commands for bot. start with prefix `/`:
 | `clear`       | `MANAGE_MESSAGE`         | Clear each all or member message in 1 command  |
 | `status`      | `ADMINISTRATOR`          | View status connection client and Database  |
 
-## `/voice` list commands
+## `/voice` list
 
-after you write `/voice`. list options:
+after you write `/voice`. and choice list options:
 
 | sub_command   | description    |
 | ------------- | -------------- |
@@ -18,3 +19,14 @@ after you write `/voice`. list options:
 | `invite`      | Invite someone to join channel  |
 | `kick`        | Kick someone from channel  |
 | `public`      | Opened or  closed status channel |
+
+## `/music` list
+
+after you write `/voice`. and choice list options:
+
+| sub_command   | description    |
+| ------------- | -------------- |
+| `play`        | Play or add music |
+| `volume`      | Change volume the music  |
+| `settings`    | Set your playing music |
+
