@@ -10,7 +10,7 @@ Here are some available commands for bot. start with prefix `/`:
 
 ## `/voice`
 
-After you `join-to-create`, will create automatic your channel with your name server, and control your channel with command below:
+After you `join-to-create`, will create automatic your channel with your name display in server, and control your channel with command below:
 
 | sub_command   | description    |
 | ------------- | -------------- |
